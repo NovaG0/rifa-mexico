@@ -419,6 +419,13 @@
   "num": "01",
   "pagado": false
  },
+ "02": {
+  "num": "02",
+  "nombre": "Carito yeya",
+  "celular": "",
+  "pagado": false,
+  "fecha": 1797821922484
+ },
  "03": {
   "celular": "",
   "fecha": 1797790421047,
