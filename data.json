@@ -46,7 +46,7 @@
   "fecha": 1797790421047,
   "nombre": "Alexandre Open",
   "num": "16",
-  "pagado": false
+  "pagado": true
  },
  "17": {
   "celular": "",
@@ -354,7 +354,7 @@
   "fecha": 1797790421047,
   "nombre": "Alexandre Open",
   "num": "85",
-  "pagado": false
+  "pagado": true
  },
  "88": {
   "celular": "",
