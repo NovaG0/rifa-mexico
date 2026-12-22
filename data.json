@@ -153,6 +153,13 @@
   "num": "31",
   "pagado": true
  },
+ "32": {
+  "num": "32",
+  "nombre": "Alfonso vecino",
+  "celular": "",
+  "pagado": false,
+  "fecha": 1797980708927
+ },
  "34": {
   "celular": "",
   "fecha": 1797790421047,
