@@ -164,7 +164,7 @@
   "num": "33",
   "nombre": "El futuro papa de mis hijos, el amor de mi vida, mi vida entera",
   "celular": "",
-  "pagado": false,
+  "pagado": true,
   "fecha": 1798033409487
  },
  "34": {
@@ -213,7 +213,7 @@
   "num": "45",
   "nombre": "El futuro papa de mis hijos, el amor de mi vida, mi vida entera",
   "celular": "",
-  "pagado": false,
+  "pagado": true,
   "fecha": 1798033409487
  },
  "46": {
@@ -353,7 +353,7 @@
   "num": "68",
   "nombre": "El futuro papa de mis hijos, el amor de mi vida, mi vida entera",
   "celular": "",
-  "pagado": false,
+  "pagado": true,
   "fecha": 1798033409487
  },
  "69": {
@@ -423,7 +423,7 @@
   "num": "78",
   "nombre": "El futuro papa de mis hijos, el amor de mi vida, mi vida entera",
   "celular": "",
-  "pagado": false,
+  "pagado": true,
   "fecha": 1798033409487
  },
  "79": {
@@ -451,7 +451,7 @@
   "num": "82",
   "nombre": "El futuro papa de mis hijos, el amor de mi vida, mi vida entera",
   "celular": "",
-  "pagado": false,
+  "pagado": true,
   "fecha": 1798033409487
  },
  "83": {
