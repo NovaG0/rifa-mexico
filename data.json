@@ -311,7 +311,7 @@
   "num": "61",
   "nombre": "Cecilia UIS",
   "celular": "",
-  "pagado": false,
+  "pagado": true,
   "fecha": 1798055981040
  },
  "62": {
@@ -542,7 +542,7 @@
   "num": "96",
   "nombre": "Cecilia UIS",
   "celular": "",
-  "pagado": false,
+  "pagado": true,
   "fecha": 1798055981040
  },
  "97": {
