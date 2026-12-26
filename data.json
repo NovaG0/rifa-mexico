@@ -53,7 +53,7 @@
   "fecha": 1797790421047,
   "nombre": "Lisbet",
   "num": "17",
-  "pagado": false
+  "pagado": true
  },
  "18": {
   "celular": "",
@@ -277,7 +277,7 @@
   "fecha": 1797790421047,
   "nombre": "Lisbet",
   "num": "54",
-  "pagado": false
+  "pagado": true
  },
  "55": {
   "num": "55",
