@@ -60,7 +60,7 @@
   "fecha": 1797790421047,
   "nombre": "Rosa fruta",
   "num": "18",
-  "pagado": false
+  "pagado": true
  },
  "19": {
   "celular": "",
@@ -109,7 +109,7 @@
   "fecha": 1797790421047,
   "nombre": "Rosa fruta",
   "num": "25",
-  "pagado": false
+  "pagado": true
  },
  "26": {
   "celular": "",
