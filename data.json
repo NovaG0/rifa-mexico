@@ -228,7 +228,7 @@
   "fecha": 1797790421047,
   "nombre": "Elizabeth Cachetes",
   "num": "44",
-  "pagado": false
+  "pagado": true
  },
  "45": {
   "num": "45",
@@ -452,7 +452,7 @@
   "fecha": 1797790421047,
   "nombre": "Elizabeth Cachetes",
   "num": "77",
-  "pagado": false
+  "pagado": true
  },
  "78": {
   "num": "78",
