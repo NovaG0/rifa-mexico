@@ -39,7 +39,7 @@
   "fecha": 1797790421047,
   "nombre": "Yaci",
   "num": "15",
-  "pagado": false
+  "pagado": true
  },
  "16": {
   "celular": "",
@@ -543,7 +543,7 @@
   "fecha": 1797790421047,
   "nombre": "Yaci",
   "num": "90",
-  "pagado": false
+  "pagado": true
  },
  "91": {
   "num": "91",
