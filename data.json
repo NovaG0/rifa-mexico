@@ -634,7 +634,7 @@
   "fecha": 1797790421047,
   "nombre": "Nelson Figueredo",
   "num": "03",
-  "pagado": false
+  "pagado": true
  },
  "04": {
   "celular": "",
@@ -669,7 +669,7 @@
   "fecha": 1797790421047,
   "nombre": "Nelson Figueredo",
   "num": "08",
-  "pagado": false
+  "pagado": true
  },
  "09": {
   "celular": "",
