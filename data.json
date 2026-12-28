@@ -221,7 +221,7 @@
   "fecha": 1797790421047,
   "nombre": "Pocho Callejón",
   "num": "42",
-  "pagado": false
+  "pagado": true
  },
  "44": {
   "celular": "",
@@ -529,7 +529,7 @@
   "fecha": 1797790421047,
   "nombre": "Pocho Callejón",
   "num": "88",
-  "pagado": false
+  "pagado": true
  },
  "89": {
   "num": "89",
