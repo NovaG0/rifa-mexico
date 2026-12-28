@@ -74,7 +74,7 @@
   "fecha": 1797790421047,
   "nombre": "Luis UIS",
   "num": "20",
-  "pagado": false
+  "pagado": true
  },
  "21": {
   "celular": "",
@@ -319,7 +319,7 @@
   "fecha": 1797790421047,
   "nombre": "Luis UIS",
   "num": "58",
-  "pagado": false
+  "pagado": true
  },
  "59": {
   "celular": "",
