@@ -395,7 +395,7 @@
   "num": "69",
   "nombre": "Yeya",
   "celular": "",
-  "pagado": false,
+  "pagado": true,
   "fecha": 1797821966727
  },
  "70": {
@@ -472,7 +472,7 @@
   "num": "80",
   "nombre": "Yeya",
   "celular": "",
-  "pagado": false,
+  "pagado": true,
   "fecha": 1797821958819
  },
  "81": {
