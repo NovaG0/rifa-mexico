@@ -514,7 +514,7 @@
   "num": "86",
   "nombre": "Lisbet",
   "celular": "",
-  "pagado": false,
+  "pagado": true,
   "fecha": 1798468824522
  },
  "87": {
@@ -577,7 +577,7 @@
   "num": "95",
   "nombre": "Lisbet",
   "celular": "",
-  "pagado": false,
+  "pagado": true,
   "fecha": 1798468824522
  },
  "96": {
