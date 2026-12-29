@@ -262,7 +262,7 @@
   "num": "49",
   "nombre": "Carlos A Yeya",
   "celular": "",
-  "pagado": false,
+  "pagado": true,
   "fecha": 1797823626481
  },
  "51": {
@@ -549,7 +549,7 @@
   "num": "91",
   "nombre": "Carlos a yeya",
   "celular": "",
-  "pagado": false,
+  "pagado": true,
   "fecha": 1797823642464
  },
  "92": {
