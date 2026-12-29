@@ -606,14 +606,14 @@
   "fecha": 1797790421047,
   "nombre": "Humberto Jaimes",
   "num": "99",
-  "pagado": false
+  "pagado": true
  },
  "00": {
   "celular": "",
   "fecha": 1797790421047,
   "nombre": "Humberto Jaimes",
   "num": "00",
-  "pagado": false
+  "pagado": true
  },
  "01": {
   "celular": "",
