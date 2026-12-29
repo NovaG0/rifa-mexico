@@ -368,7 +368,7 @@
   "fecha": 1797790421047,
   "nombre": "Yurani cajera tienda",
   "num": "65",
-  "pagado": false
+  "pagado": true
  },
  "66": {
   "celular": "",
@@ -494,7 +494,7 @@
   "fecha": 1797790421047,
   "nombre": "Yurani cajera tienda",
   "num": "83",
-  "pagado": false
+  "pagado": true
  },
  "84": {
   "celular": "",
