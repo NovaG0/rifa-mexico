@@ -50,11 +50,12 @@
   "pagado": false
  },
  "17": {
-  "celular": "",
-  "fecha": 1797790421047,
-  "nombre": "Lisbet",
   "num": "17",
-  "pagado": true
+  "nombre": "Lisbet",
+  "celular": "",
+  "pagado": true,
+  "medio": "transferencia",
+  "fecha": 1797790421047
  },
  "18": {
   "celular": "",
@@ -291,11 +292,12 @@
   "fecha": 1798032332659
  },
  "54": {
-  "celular": "",
-  "fecha": 1797790421047,
-  "nombre": "Lisbet",
   "num": "54",
-  "pagado": true
+  "nombre": "Lisbet",
+  "celular": "",
+  "pagado": true,
+  "medio": "transferencia",
+  "fecha": 1797790421047
  },
  "55": {
   "num": "55",
@@ -522,6 +524,7 @@
   "nombre": "Lisbet",
   "celular": "",
   "pagado": true,
+  "medio": "transferencia",
   "fecha": 1798468824522
  },
  "87": {
@@ -585,6 +588,7 @@
   "nombre": "Lisbet",
   "celular": "",
   "pagado": true,
+  "medio": "transferencia",
   "fecha": 1798468824522
  },
  "96": {
