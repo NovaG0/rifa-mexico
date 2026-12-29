@@ -352,7 +352,8 @@
   "fecha": 1797790421047,
   "nombre": "Ferney",
   "num": "56",
-  "pagado": false
+  "pagado": true,
+  "medio": "transferencia"
  },
  "57": {
   "celular": "",
@@ -429,7 +430,8 @@
   "fecha": 1797790421047,
   "nombre": "Ferney",
   "num": "66",
-  "pagado": false
+  "pagado": true,
+  "medio": "transferencia"
  },
  "67": {
   "num": "67",
