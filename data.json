@@ -218,8 +218,9 @@
   "num": "38",
   "nombre": "Luisa UIS",
   "celular": "",
-  "pagado": false,
-  "fecha": 1798054233827
+  "pagado": true,
+  "fecha": 1798054233827,
+  "medio": "transferencia"
  },
  "39": {
   "num": "39",
@@ -531,8 +532,9 @@
   "num": "79",
   "nombre": "Luisa UIS",
   "celular": "",
-  "pagado": false,
-  "fecha": 1798054233828
+  "pagado": true,
+  "fecha": 1798054233828,
+  "medio": "transferencia"
  },
  "80": {
   "num": "80",
