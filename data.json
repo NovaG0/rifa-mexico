@@ -36,11 +36,12 @@
   "fecha": 1797790421047
  },
  "15": {
-  "celular": "",
-  "fecha": 1797790421047,
-  "nombre": "Yaci",
   "num": "15",
-  "pagado": true
+  "nombre": "Yaci",
+  "celular": "",
+  "pagado": true,
+  "medio": "transferencia",
+  "fecha": 1797790421047
  },
  "16": {
   "celular": "",
@@ -559,11 +560,12 @@
   "fecha": 1797821897273
  },
  "90": {
-  "celular": "",
-  "fecha": 1797790421047,
-  "nombre": "Yaci",
   "num": "90",
-  "pagado": true
+  "nombre": "Yaci",
+  "celular": "",
+  "pagado": true,
+  "medio": "transferencia",
+  "fecha": 1797790421047
  },
  "91": {
   "num": "91",
