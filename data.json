@@ -158,11 +158,12 @@
   "pagado": false
  },
  "31": {
-  "celular": "",
-  "fecha": 1797790421047,
-  "nombre": "Deisy Tienda",
   "num": "31",
-  "pagado": true
+  "nombre": "Deisy Tienda",
+  "celular": "",
+  "pagado": true,
+  "medio": "transferencia",
+  "fecha": 1797790421047
  },
  "32": {
   "num": "32",
@@ -467,11 +468,12 @@
   "pagado": false
  },
  "75": {
-  "celular": "",
-  "fecha": 1797790421047,
-  "nombre": "Deisy Tienda",
   "num": "75",
-  "pagado": true
+  "nombre": "Deisy Tienda",
+  "celular": "",
+  "pagado": true,
+  "medio": "transferencia",
+  "fecha": 1797790421047
  },
  "76": {
   "celular": "",
