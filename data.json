@@ -212,6 +212,7 @@
   "nombre": "Luchin yeya",
   "celular": "",
   "pagado": true,
+  "medio": "transferencia",
   "fecha": 1797825456241
  },
  "40": {
@@ -580,6 +581,7 @@
   "nombre": "Luchin yeya",
   "celular": "",
   "pagado": true,
+  "medio": "transferencia",
   "fecha": 1797825473766
  },
  "94": {
