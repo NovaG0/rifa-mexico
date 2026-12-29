@@ -26,7 +26,8 @@
   "fecha": 1797790421047,
   "nombre": "Claudia Córdoba",
   "num": "13",
-  "pagado": false
+  "pagado": true,
+  "medio": "transferencia"
  },
  "14": {
   "num": "14",
@@ -96,14 +97,16 @@
   "fecha": 1797790421047,
   "nombre": "Claudia Córdoba",
   "num": "22",
-  "pagado": false
+  "pagado": true,
+  "medio": "transferencia"
  },
  "23": {
   "celular": "",
   "fecha": 1797790421047,
   "nombre": "Claudia Córdoba",
   "num": "23",
-  "pagado": false
+  "pagado": true,
+  "medio": "transferencia"
  },
  "24": {
   "num": "24",
@@ -133,7 +136,8 @@
   "fecha": 1797790421047,
   "nombre": "Claudia Córdoba",
   "num": "27",
-  "pagado": false
+  "pagado": true,
+  "medio": "transferencia"
  },
  "28": {
   "num": "28",
@@ -624,7 +628,8 @@
   "fecha": 1797790421047,
   "nombre": "Claudia Córdoba",
   "num": "94",
-  "pagado": false
+  "pagado": true,
+  "medio": "transferencia"
  },
  "95": {
   "num": "95",
@@ -708,7 +713,8 @@
   "fecha": 1797790421047,
   "nombre": "Claudia Córdoba",
   "num": "05",
-  "pagado": false
+  "pagado": true,
+  "medio": "transferencia"
  },
  "06": {
   "num": "06",
