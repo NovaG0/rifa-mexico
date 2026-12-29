@@ -142,11 +142,12 @@
   "fecha": 1797790421047
  },
  "29": {
-  "celular": "",
-  "fecha": 1797790421047,
-  "nombre": "Elizabeth UIS Sahir",
   "num": "29",
-  "pagado": true
+  "nombre": "Elizabeth UIS Sahir",
+  "celular": "",
+  "pagado": true,
+  "medio": "transferencia",
+  "fecha": 1797790421047
  },
  "30": {
   "celular": "",
@@ -435,11 +436,12 @@
   "pagado": false
  },
  "72": {
-  "celular": "",
-  "fecha": 1797790421047,
-  "nombre": "Elizabeth UIS Sahir",
   "num": "72",
-  "pagado": true
+  "nombre": "Elizabeth UIS Sahir",
+  "celular": "",
+  "pagado": true,
+  "medio": "transferencia",
+  "fecha": 1797790421047
  },
  "73": {
   "celular": "",
