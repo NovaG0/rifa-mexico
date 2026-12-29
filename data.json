@@ -130,7 +130,7 @@
   "fecha": 1797790421047,
   "nombre": "Yuli Tienda",
   "num": "28",
-  "pagado": true
+  "pagado": false
  },
  "29": {
   "celular": "",
@@ -403,7 +403,7 @@
   "fecha": 1797790421047,
   "nombre": "Yuli Tienda",
   "num": "70",
-  "pagado": true
+  "pagado": false
  },
  "71": {
   "celular": "",
