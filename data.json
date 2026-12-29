@@ -285,6 +285,7 @@
   "nombre": "Carlos A Yeya",
   "celular": "",
   "pagado": true,
+  "medio": "transferencia",
   "fecha": 1797823626481
  },
  "51": {
@@ -596,9 +597,10 @@
  },
  "91": {
   "num": "91",
-  "nombre": "Carlos a yeya",
+  "nombre": "Carlos A Yeya",
   "celular": "",
   "pagado": true,
+  "medio": "transferencia",
   "fecha": 1797823642464
  },
  "92": {
