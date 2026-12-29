@@ -14,11 +14,12 @@
   "pagado": false
  },
  "12": {
-  "celular": "",
-  "fecha": 1797790421047,
-  "nombre": "Don Francisco",
   "num": "12",
-  "pagado": true
+  "nombre": "Don Francisco",
+  "celular": "",
+  "pagado": true,
+  "medio": "transferencia",
+  "fecha": 1797790421047
  },
  "13": {
   "celular": "",
@@ -384,11 +385,12 @@
   "fecha": 1798032324651
  },
  "64": {
-  "celular": "",
-  "fecha": 1797790421047,
-  "nombre": "Don Francisco",
   "num": "64",
-  "pagado": true
+  "nombre": "Don Francisco",
+  "celular": "",
+  "pagado": true,
+  "medio": "transferencia",
+  "fecha": 1797790421047
  },
  "65": {
   "num": "65",
