@@ -182,11 +182,12 @@
   "fecha": 1798033409487
  },
  "34": {
-  "celular": "",
-  "fecha": 1797790421047,
-  "nombre": "Cristina Vecina",
   "num": "34",
-  "pagado": true
+  "nombre": "Cristina Vecina",
+  "celular": "",
+  "pagado": true,
+  "medio": "transferencia",
+  "fecha": 1797790421047
  },
  "35": {
   "num": "35",
@@ -264,11 +265,12 @@
   "fecha": 1797811330486
  },
  "47": {
-  "celular": "",
-  "fecha": 1797790421047,
-  "nombre": "Cristina Vecina",
   "num": "47",
-  "pagado": true
+  "nombre": "Cristina Vecina",
+  "celular": "",
+  "pagado": true,
+  "medio": "transferencia",
+  "fecha": 1797790421047
  },
  "48": {
   "num": "48",
