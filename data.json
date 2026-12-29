@@ -236,11 +236,12 @@
   "fecha": 1797790421047
  },
  "44": {
-  "celular": "",
-  "fecha": 1797790421047,
-  "nombre": "Elizabeth Cachetes",
   "num": "44",
-  "pagado": true
+  "nombre": "Elizabeth Cachetes",
+  "celular": "",
+  "pagado": true,
+  "medio": "transferencia",
+  "fecha": 1797790421047
  },
  "45": {
   "num": "45",
@@ -472,11 +473,12 @@
   "pagado": false
  },
  "77": {
-  "celular": "",
-  "fecha": 1797790421047,
-  "nombre": "Elizabeth Cachetes",
   "num": "77",
-  "pagado": true
+  "nombre": "Elizabeth Cachetes",
+  "celular": "",
+  "pagado": true,
+  "medio": "transferencia",
+  "fecha": 1797790421047
  },
  "78": {
   "num": "78",
