@@ -198,15 +198,17 @@
   "num": "35",
   "nombre": "Giovanny amigo Esneider",
   "celular": "",
-  "pagado": false,
-  "fecha": 1798160035048
+  "pagado": true,
+  "fecha": 1798160035048,
+  "medio": "efectivo"
  },
  "36": {
   "num": "36",
   "nombre": "Giovanny amigo Esneider",
   "celular": "",
-  "pagado": false,
-  "fecha": 1798160035048
+  "pagado": true,
+  "fecha": 1798160035048,
+  "medio": "efectivo"
  },
  "37": {
   "num": "37",
