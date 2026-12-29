@@ -50,7 +50,8 @@
   "fecha": 1797790421047,
   "nombre": "Alexandre Open",
   "num": "16",
-  "pagado": false
+  "pagado": true,
+  "medio": "transferencia"
  },
  "17": {
   "num": "17",
@@ -581,7 +582,8 @@
   "fecha": 1797790421047,
   "nombre": "Alexandre Open",
   "num": "85",
-  "pagado": false
+  "pagado": true,
+  "medio": "transferencia"
  },
  "86": {
   "num": "86",
