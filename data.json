@@ -631,18 +631,20 @@
   "fecha": 1797790421047
  },
  "99": {
-  "celular": "",
-  "fecha": 1797790421047,
-  "nombre": "Humberto Jaimes",
   "num": "99",
-  "pagado": true
+  "nombre": "Humberto Jaimes",
+  "celular": "",
+  "pagado": true,
+  "medio": "transferencia",
+  "fecha": 1797790421047
  },
  "00": {
-  "celular": "",
-  "fecha": 1797790421047,
-  "nombre": "Humberto Jaimes",
   "num": "00",
-  "pagado": true
+  "nombre": "Humberto Jaimes",
+  "celular": "",
+  "pagado": true,
+  "medio": "transferencia",
+  "fecha": 1797790421047
  },
  "01": {
   "celular": "",
