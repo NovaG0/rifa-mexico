@@ -412,6 +412,7 @@
   "nombre": "Yeya",
   "celular": "",
   "pagado": true,
+  "medio": "efectivo",
   "fecha": 1797821966727
  },
  "70": {
@@ -490,6 +491,7 @@
   "nombre": "Yeya",
   "celular": "",
   "pagado": true,
+  "medio": "efectivo",
   "fecha": 1797821958819
  },
  "81": {
