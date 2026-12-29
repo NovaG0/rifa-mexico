@@ -206,7 +206,7 @@
   "num": "39",
   "nombre": "Luchin yeya",
   "celular": "",
-  "pagado": false,
+  "pagado": true,
   "fecha": 1797825456241
  },
  "40": {
@@ -563,7 +563,7 @@
   "num": "93",
   "nombre": "Luchin yeya",
   "celular": "",
-  "pagado": false,
+  "pagado": true,
   "fecha": 1797825473766
  },
  "94": {
