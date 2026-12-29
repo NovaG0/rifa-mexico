@@ -168,6 +168,15 @@ body.share .pc.sel{background:#f5b6c8;color:#2b1b22}
 body:not(.pub) #connect{display:none}
 body.pub #admin{display:none}
 #sync{font-size:15px;color:var(--soft);margin:0 0 10px}
+.medios{grid-template-columns:repeat(2,minmax(0,1fr))!important;margin-top:-6px}
+.medios .st{border:2px solid transparent;font:inherit;font-size:15px;color:var(--soft);cursor:pointer}
+.medios .st[aria-pressed=true]{border-color:var(--ink)}
+.medio{display:none;gap:8px;margin-top:10px}
+.medio.on{display:flex}
+.medio label{flex:1;display:flex!important;align-items:center;justify-content:center;gap:8px;margin:0!important;min-height:48px;border:2px solid var(--pink);border-radius:14px;background:#fff;font-weight:700;cursor:pointer}
+.medio input{width:20px;height:20px;accent-color:var(--blue)}
+.medio label:has(input:checked){border-color:var(--blue);background:#eef3ff}
+.mtag{font-size:13px;font-weight:700;border-radius:999px;padding:0 8px;background:#eef3ff;color:var(--blue);margin-left:6px;white-space:nowrap}
 </style>
 <div class="pubbar"><button class="main" id="shareBtn">Guardar imagen de la rifa</button><button class="ghost" id="connect">Administrar</button></div>
 <div class="wrap admin" id="admin">
@@ -180,6 +189,11 @@ body.pub #admin{display:none}
     <div class="st o"><b id="sPend">0</b>sin pagar</div>
     <div class="st"><b id="sRec">$0</b>recaudado · <span id="sCob">$0</span> por cobrar</div>
   </div>
+  <div class="stats medios">
+    <button class="st" data-f="efectivo"><b id="sEf">$0</b>💵 en efectivo · <span id="nEf">0</span> puestos</button>
+    <button class="st" data-f="transferencia"><b id="sTr">$0</b>📲 por transferencia · <span id="nTr">0</span> puestos</button>
+  </div>
+  <p class="hint" id="sinMedio" style="display:none"></p>
   <div class="tools">
     <div class="tabs" role="group" aria-label="Filtrar">
       <button data-f="todos" aria-pressed="true">Todos</button>
@@ -252,6 +266,10 @@ body.share #stage{cursor:pointer}
   <label for="celular">Celular</label>
   <input type="tel" id="celular" inputmode="tel" placeholder="Ej. 310 555 1234">
   <label class="chk"><input type="checkbox" id="pagado"> Ya pagó</label>
+  <div class="medio" id="fMedio" role="radiogroup" aria-label="Medio de pago">
+    <label><input type="radio" name="medio" value="efectivo"> 💵 Efectivo</label>
+    <label><input type="radio" name="medio" value="transferencia"> 📲 Transferencia</label>
+  </div>
   <div class="row"><button type="button" class="ghost" id="fCancel">Cancelar</button><button type="submit" class="main">Guardar</button></div>
 </form></div>
 
@@ -262,6 +280,13 @@ body.share #stage{cursor:pointer}
   <p class="info" id="dEst"></p>
   <div class="row"><button class="main" id="dToggle"></button><button class="ghost" id="dEdit">Editar</button></div>
   <div class="row"><button class="danger" id="dFree"></button><button class="ghost" id="dClose">Cerrar</button></div>
+</div></div>
+
+<div class="ov" id="ovPay"><div class="md">
+  <h4>¿Cómo pagó?</h4>
+  <p class="info" id="payTxt"></p>
+  <div class="row"><button class="main" data-m="efectivo">💵 Efectivo</button><button class="main" data-m="transferencia" style="background:var(--blue)">📲 Transferencia</button></div>
+  <div class="row"><button class="ghost" id="payNo">Cancelar</button></div>
 </div></div>
 
 <div class="ov" id="ovConf"><div class="md">
@@ -316,14 +341,20 @@ function buyers(){
   return [...m.values()].map(b=>(b.pag=b.nums.filter(n=>data[n].pagado).length,b));
 }
 function cls(n,base){const r=data[n];
-  const ok=filtro==='todos'||(filtro==='pagados'&&r?.pagado)||(filtro==='pendientes'&&r&&!r.pagado)||(filtro==='libres'&&!r);
+  const ok=filtro==='todos'||(filtro==='pagados'&&r?.pagado)||(filtro==='pendientes'&&r&&!r.pagado)||(filtro==='libres'&&!r)||((filtro==='efectivo'||filtro==='transferencia')&&r?.pagado&&r.medio===filtro);
   return base+(r?(r.pagado?' t':' t p'):'')+(sel.has(n)?' sel':'')+(ok?'':' dim');
 }
 function cell(n,base){const r=data[n];
   return `<button class="${cls(n,base)}" data-n="${n}" aria-label="Puesto ${n}, ${r?(r.pagado?'pagado':'sin pagar'):'libre'}">${r?PLANE:n}</button>`}
 function renderGrid(){$('grid').innerHTML=N.map(n=>cell(n,'n')).join('');$('pgrid').innerHTML=N.map(n=>cell(n,'pc')).join('')}
+const MED={efectivo:'💵 Efectivo',transferencia:'📲 Transferencia'};
+const medioDe=b=>{const m=[...new Set(b.nums.filter(n=>data[n].pagado).map(n=>data[n].medio||''))];return m.length===1?m[0]:(m.length?'mixto':'')};
 function renderStats(){
   const v=N.filter(n=>data[n]),p=v.filter(n=>data[n].pagado).length;
+  const ef=v.filter(n=>data[n].pagado&&data[n].medio==='efectivo').length,tr=v.filter(n=>data[n].pagado&&data[n].medio==='transferencia').length,sm=p-ef-tr;
+  $('sEf').textContent=money(ef*10000);$('nEf').textContent=ef;$('sTr').textContent=money(tr*10000);$('nTr').textContent=tr;
+  $('sinMedio').style.display=sm?'':'none';$('sinMedio').textContent=sm?`${sm} puestos pagados no tienen anotado si fue en efectivo o transferencia (filtra "Pagados" y toca cada uno para anotarlo).`:'';
+  document.querySelectorAll('.medios .st').forEach(x=>x.setAttribute('aria-pressed',x.dataset.f===filtro));
   $('sVend').textContent=v.length;$('sPag').textContent=p;$('sPend').textContent=v.length-p;
   $('sRec').textContent=money(p*10000);$('sCob').textContent=money((v.length-p)*10000);
 }
@@ -332,11 +363,12 @@ function renderList(){
   let bs=buyers();
   if(filtro==='pagados')bs=bs.filter(b=>b.pag===b.nums.length);
   if(filtro==='pendientes')bs=bs.filter(b=>b.pag<b.nums.length);
+  if(filtro==='efectivo'||filtro==='transferencia')bs=bs.filter(b=>b.nums.some(n=>data[n].pagado&&data[n].medio===filtro));
   const t=q.trim().toLowerCase();
   if(t)bs=bs.filter(b=>(b.nombre||'').toLowerCase().includes(t)||(digits(t)&&digits(b.celular).includes(digits(t)))||b.nums.includes(t.padStart(2,'0')));
   bs.sort((a,b)=>(a.nombre||'').localeCompare(b.nombre||'','es'));
   $('lista').innerHTML=bs.length?bs.map(b=>{const all=b.pag===b.nums.length,ph=digits(b.celular);
-    return `<div class="b ${all?'ok':'p'}" data-k="${esc(b.k)}"><div><strong>${esc(b.nombre)}</strong><div class="tel">${ph?`${esc(b.celular)} · <a href="https://wa.me/57${esc(ph.slice(-10))}" target="_blank" rel="noopener">WhatsApp</a>`:'Sin celular'}</div></div>
+    return `<div class="b ${all?'ok':'p'}" data-k="${esc(b.k)}"><div><strong>${esc(b.nombre)}</strong>${b.pag?`<span class="mtag">${{efectivo:'💵 Efectivo',transferencia:'📲 Transf.',mixto:'Mixto'}[medioDe(b)]||'¿Medio?'}</span>`:''}<div class="tel">${ph?`${esc(b.celular)} · <a href="https://wa.me/57${esc(ph.slice(-10))}" target="_blank" rel="noopener">WhatsApp</a>`:'Sin celular'}</div></div>
     <button class="tg ${all?'ok':''}" data-k="${esc(b.k)}">${all?'Pagado ✓':'Marcar pagado'}</button>
     <div class="nums">${b.nums.map(n=>`<span class="${data[n].pagado?'':'p'}">${n}</span>`).join('')}</div></div>`}).join('')
     :`<p class="empty">${loaded?'No hay compradores en este filtro.':'Cargando…'}</p>`;
@@ -386,16 +418,21 @@ $('grid').addEventListener('click',tapCell);$('pgrid').addEventListener('click',
 $('barClear').onclick=()=>{sel.clear();render()};
 $('barGo').onclick=()=>{editNums=null;$('fTitle').textContent='Nuevo comprador';
   $('form').reset();$('fNums').innerHTML=[...sel].sort().map(n=>`<span>${n}</span>`).join('');
-  open('ovForm');setTimeout(()=>$('nombre').focus(),50)};
+  setRadio('');syncMedio();open('ovForm');setTimeout(()=>$('nombre').focus(),50)};
 $('fCancel').onclick=()=>close('ovForm');
+const syncMedio=()=>{$('fMedio').classList.toggle('on',$('pagado').checked)};
+$('pagado').addEventListener('change',syncMedio);
+const setRadio=m=>document.querySelectorAll('input[name=medio]').forEach(r=>r.checked=r.value===m);
 $('form').addEventListener('submit',async e=>{e.preventDefault();
   const nombre=$('nombre').value.trim();if(!nombre)return;
   const celular=$('celular').value.trim(),pagado=$('pagado').checked;
+  const medio=pagado?(document.querySelector('input[name=medio]:checked')?.value||''):'';
+  if(pagado&&!medio){toast('Elige si pagó en efectivo o por transferencia');return}
   const nums=editNums||[...sel].sort();
   const taken=editNums?[]:nums.filter(n=>data[n]);
   if(taken.length){toast(`El ${taken.join(', ')} ya fue tomado`);sel=new Set(nums.filter(n=>!data[n]));render();return}
   close('ovForm');
-  try{for(const n of nums)await save(n,{num:n,nombre,celular,pagado,fecha:data[n]?.fecha||Date.now()});
+  try{for(const n of nums)await save(n,{num:n,nombre,celular,pagado,medio,fecha:data[n]?.fecha||Date.now()});
     toast(editNums?'Cambios guardados':`Guardado: ${nums.join(', ')}`)}
   catch(err){toast('No se pudo guardar. Intenta de nuevo.')}
   sel.clear();editNums=null;$('form').reset();render();
@@ -406,18 +443,23 @@ function openDet(k){detKey=k;const b=buyers().find(x=>x.k===k);if(!b)return clos
   $('dNom').textContent=b.nombre;
   $('dTel').innerHTML=ph?`${esc(b.celular)} · <a href="https://wa.me/57${esc(ph.slice(-10))}" target="_blank" rel="noopener">Escribir por WhatsApp</a>`:'Sin celular';
   $('dNums').innerHTML=b.nums.map(n=>`<span class="${data[n].pagado?'':'p'}">${n}</span>`).join('');
-  $('dEst').textContent=all?'Todo pagado':`Debe ${money((b.nums.length-b.pag)*10000)}`;
+  const md=medioDe(b);$('dEst').textContent=(all?'Todo pagado':`Debe ${money((b.nums.length-b.pag)*10000)}`)+(b.pag?` · ${md==='efectivo'?'pagó en efectivo':md==='transferencia'?'pagó por transferencia':md==='mixto'?'pagó en efectivo y transferencia':'sin anotar si fue efectivo o transferencia'}`:'');
   $('dToggle').textContent=all?'Marcar sin pagar':'Marcar pagado';
   $('dFree').textContent=b.nums.length>1?'Liberar un puesto':'Liberar puesto';
   open('ovDet');
 }
-async function setPaid(k,v){const b=buyers().find(x=>x.k===k);if(!b)return;
-  try{for(const n of b.nums)await save(n,{...data[n],pagado:v});toast(v?'Marcado como pagado':'Marcado sin pagar')}
+async function setPaid(k,v,medio=''){const b=buyers().find(x=>x.k===k);if(!b)return;
+  try{for(const n of b.nums)await save(n,{...data[n],pagado:v,medio:v?medio:''});toast(v?`Pagado (${medio})`:'Marcado sin pagar')}
   catch(e){toast('No se pudo guardar')}render()}
-$('dToggle').onclick=async()=>{const b=buyers().find(x=>x.k===detKey);await setPaid(detKey,b.pag<b.nums.length);openDet(detKey)};
+let payKey=null,payBack=false;
+function askPay(k,back){const b=buyers().find(x=>x.k===k);if(!b)return;payKey=k;payBack=back;
+  $('payTxt').textContent=`${b.nombre} · puestos ${b.nums.join(', ')} · ${money(b.nums.length*10000)}`;open('ovPay')}
+document.querySelectorAll('#ovPay [data-m]').forEach(x=>x.onclick=async()=>{close('ovPay');await setPaid(payKey,true,x.dataset.m);if(payBack)openDet(payKey)});
+$('payNo').onclick=()=>{close('ovPay');if(payBack)openDet(payKey)};
+$('dToggle').onclick=async()=>{const b=buyers().find(x=>x.k===detKey);if(b.pag<b.nums.length){close('ovDet');askPay(detKey,true)}else{await setPaid(detKey,false);openDet(detKey)}};
 $('dEdit').onclick=()=>{const b=buyers().find(x=>x.k===detKey);close('ovDet');editNums=b.nums;
   $('fTitle').textContent='Editar comprador';$('fNums').innerHTML=b.nums.map(n=>`<span>${n}</span>`).join('');
-  $('nombre').value=b.nombre;$('celular').value=b.celular||'';$('pagado').checked=b.pag===b.nums.length;open('ovForm')};
+  $('nombre').value=b.nombre;$('celular').value=b.celular||'';$('pagado').checked=b.pag===b.nums.length;const m=medioDe(b);setRadio(m==='mixto'?'':m);syncMedio();open('ovForm')};
 $('dClose').onclick=()=>close('ovDet');
 $('dFree').onclick=()=>{const b=buyers().find(x=>x.k===detKey);close('ovDet');
   $('cTxt').innerHTML=b.nums.length>1?'Toca el puesto que quieres liberar:<div class="nums" style="margin-top:8px">'+b.nums.map(n=>`<button class="ghost" data-free="${n}" style="min-height:40px;padding:0 14px">${n}</button>`).join('')+'</div>':`El puesto ${b.nums[0]} de ${esc(b.nombre)} quedará libre otra vez.`;
@@ -429,8 +471,10 @@ $('cYes').onclick=async()=>{close('ovConf');if(!freeNum)return;try{await remove(
 document.querySelectorAll('.ov').forEach(o=>o.addEventListener('click',e=>{if(e.target===o)o.classList.remove('on')}));
 
 $('lista').addEventListener('click',e=>{const t=e.target.closest('.tg');
-  if(t){const b=buyers().find(x=>x.k===t.dataset.k);return b&&setPaid(b.k,b.pag<b.nums.length)}
+  if(t){const b=buyers().find(x=>x.k===t.dataset.k);if(!b)return;return b.pag<b.nums.length?askPay(b.k,false):openDet(b.k)}
   const c=e.target.closest('.b');if(c&&!e.target.closest('a'))openDet(c.dataset.k)});
+document.querySelectorAll('.medios .st').forEach(b=>b.onclick=()=>{filtro=filtro===b.dataset.f?'todos':b.dataset.f;
+  document.querySelectorAll('.tabs button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.f===filtro));render()});
 document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{filtro=b.dataset.f;
   document.querySelectorAll('.tabs button').forEach(x=>x.setAttribute('aria-pressed',x===b));render()});
 $('buscar').addEventListener('input',e=>{q=e.target.value;renderList()});
