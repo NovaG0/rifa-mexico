@@ -245,6 +245,14 @@
   "medio": "efectivo",
   "fecha": 1797790421047
  },
+ "43": {
+  "num": "43",
+  "nombre": "Papá Santiago Fabián",
+  "celular": "",
+  "pagado": true,
+  "medio": "transferencia",
+  "fecha": 1798574822763
+ },
  "44": {
   "num": "44",
   "nombre": "Elizabeth Cachetes",
