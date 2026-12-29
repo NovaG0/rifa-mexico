@@ -277,11 +277,12 @@
   "fecha": 1797823626481
  },
  "51": {
-  "celular": "",
-  "fecha": 1797790421047,
-  "nombre": "Marcela Vecina",
   "num": "51",
-  "pagado": true
+  "nombre": "Marcela Vecina",
+  "celular": "",
+  "pagado": true,
+  "medio": "efectivo",
+  "fecha": 1797790421047
  },
  "52": {
   "num": "52",
@@ -577,11 +578,12 @@
   "fecha": 1797823642464
  },
  "92": {
-  "celular": "",
-  "fecha": 1797790421047,
-  "nombre": "Marcela Vecina",
   "num": "92",
-  "pagado": true
+  "nombre": "Marcela Vecina",
+  "celular": "",
+  "pagado": true,
+  "medio": "efectivo",
+  "fecha": 1797790421047
  },
  "93": {
   "num": "93",
