@@ -354,6 +354,7 @@
   "nombre": "Giovanny hijo Cristina",
   "celular": "",
   "pagado": true,
+  "medio": "efectivo",
   "fecha": 1797864746002
  },
  "63": {
@@ -533,6 +534,7 @@
   "nombre": "Giovanny hijo Cristina",
   "celular": "",
   "pagado": true,
+  "medio": "efectivo",
   "fecha": 1797864753649
  },
  "88": {
