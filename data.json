@@ -405,11 +405,12 @@
   "pagado": false
  },
  "67": {
-  "celular": "",
-  "fecha": 1797790421047,
-  "nombre": "Cansón Juan Carlos",
   "num": "67",
-  "pagado": true
+  "nombre": "Cansón Juan Carlos",
+  "celular": "",
+  "pagado": true,
+  "medio": "transferencia",
+  "fecha": 1797790421047
  },
  "68": {
   "num": "68",
@@ -451,11 +452,12 @@
   "fecha": 1797790421047
  },
  "73": {
-  "celular": "",
-  "fecha": 1797790421047,
-  "nombre": "Cansón Juan Carlos",
   "num": "73",
-  "pagado": true
+  "nombre": "Cansón Juan Carlos",
+  "celular": "",
+  "pagado": true,
+  "medio": "transferencia",
+  "fecha": 1797790421047
  },
  "74": {
   "celular": "",
