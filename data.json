@@ -58,11 +58,12 @@
   "fecha": 1797790421047
  },
  "18": {
-  "celular": "",
-  "fecha": 1797790421047,
-  "nombre": "Rosa fruta",
   "num": "18",
-  "pagado": true
+  "nombre": "Rosa fruta",
+  "celular": "",
+  "pagado": true,
+  "medio": "transferencia",
+  "fecha": 1797790421047
  },
  "19": {
   "celular": "",
@@ -108,11 +109,12 @@
   "fecha": 1797821937308
  },
  "25": {
-  "celular": "",
-  "fecha": 1797790421047,
-  "nombre": "Rosa fruta",
   "num": "25",
-  "pagado": true
+  "nombre": "Rosa fruta",
+  "celular": "",
+  "pagado": true,
+  "medio": "transferencia",
+  "fecha": 1797790421047
  },
  "26": {
   "num": "26",
