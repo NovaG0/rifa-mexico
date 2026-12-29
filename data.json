@@ -213,7 +213,7 @@
   "num": "40",
   "nombre": "Cris Jose",
   "celular": "",
-  "pagado": false,
+  "pagado": true,
   "fecha": 1798033343206
  },
  "42": {
@@ -297,7 +297,7 @@
   "num": "55",
   "nombre": "Cris Jose",
   "celular": "",
-  "pagado": false,
+  "pagado": true,
   "fecha": 1798033343206
  },
  "56": {
