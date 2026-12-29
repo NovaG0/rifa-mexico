@@ -368,6 +368,7 @@
   "nombre": "Cecilia UIS",
   "celular": "",
   "pagado": true,
+  "medio": "transferencia",
   "fecha": 1798055981040
  },
  "62": {
@@ -636,6 +637,7 @@
   "nombre": "Cecilia UIS",
   "celular": "",
   "pagado": true,
+  "medio": "transferencia",
   "fecha": 1798055981040
  },
  "97": {
