@@ -28,11 +28,12 @@
   "pagado": false
  },
  "14": {
-  "celular": "",
-  "fecha": 1797790421047,
-  "nombre": "José Alberto Rondón",
   "num": "14",
-  "pagado": true
+  "nombre": "José Alberto Rondón",
+  "celular": "",
+  "pagado": true,
+  "medio": "transferencia",
+  "fecha": 1797790421047
  },
  "15": {
   "celular": "",
@@ -112,11 +113,12 @@
   "pagado": true
  },
  "26": {
-  "celular": "",
-  "fecha": 1797790421047,
-  "nombre": "José Alberto Rondón",
   "num": "26",
-  "pagado": true
+  "nombre": "José Alberto Rondón",
+  "celular": "",
+  "pagado": true,
+  "medio": "transferencia",
+  "fecha": 1797790421047
  },
  "27": {
   "celular": "",
@@ -253,11 +255,12 @@
   "pagado": true
  },
  "48": {
-  "celular": "",
-  "fecha": 1797790421047,
-  "nombre": "José Alberto Rondón",
   "num": "48",
-  "pagado": true
+  "nombre": "José Alberto Rondón",
+  "celular": "",
+  "pagado": true,
+  "medio": "transferencia",
+  "fecha": 1797790421047
  },
  "49": {
   "num": "49",
@@ -641,11 +644,12 @@
   "pagado": true
  },
  "04": {
-  "celular": "",
-  "fecha": 1797790421047,
-  "nombre": "José Alberto Rondón",
   "num": "04",
-  "pagado": true
+  "nombre": "José Alberto Rondón",
+  "celular": "",
+  "pagado": true,
+  "medio": "transferencia",
+  "fecha": 1797790421047
  },
  "05": {
   "celular": "",
@@ -655,11 +659,12 @@
   "pagado": false
  },
  "06": {
-  "celular": "",
-  "fecha": 1797790421047,
-  "nombre": "José Alberto Rondón",
   "num": "06",
-  "pagado": true
+  "nombre": "José Alberto Rondón",
+  "celular": "",
+  "pagado": true,
+  "medio": "transferencia",
+  "fecha": 1797790421047
  },
  "07": {
   "celular": "",
