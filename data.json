@@ -72,11 +72,12 @@
   "pagado": true
  },
  "20": {
-  "celular": "",
-  "fecha": 1797790421047,
-  "nombre": "Luis UIS",
   "num": "20",
-  "pagado": true
+  "nombre": "Luis UIS",
+  "celular": "",
+  "pagado": true,
+  "medio": "efectivo",
+  "fecha": 1797790421047
  },
  "21": {
   "celular": "",
@@ -322,11 +323,12 @@
   "pagado": false
  },
  "58": {
-  "celular": "",
-  "fecha": 1797790421047,
-  "nombre": "Luis UIS",
   "num": "58",
-  "pagado": true
+  "nombre": "Luis UIS",
+  "celular": "",
+  "pagado": true,
+  "medio": "efectivo",
+  "fecha": 1797790421047
  },
  "59": {
   "celular": "",
