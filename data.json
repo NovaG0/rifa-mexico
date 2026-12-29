@@ -221,11 +221,12 @@
   "fecha": 1798033343206
  },
  "42": {
-  "celular": "",
-  "fecha": 1797790421047,
-  "nombre": "Pocho Callejón",
   "num": "42",
-  "pagado": true
+  "nombre": "Pocho Callejón",
+  "celular": "",
+  "pagado": true,
+  "medio": "efectivo",
+  "fecha": 1797790421047
  },
  "44": {
   "celular": "",
@@ -535,11 +536,12 @@
   "fecha": 1797864753649
  },
  "88": {
-  "celular": "",
-  "fecha": 1797790421047,
-  "nombre": "Pocho Callejón",
   "num": "88",
-  "pagado": true
+  "nombre": "Pocho Callejón",
+  "celular": "",
+  "pagado": true,
+  "medio": "efectivo",
+  "fecha": 1797790421047
  },
  "89": {
   "num": "89",
