@@ -296,6 +296,7 @@
   "nombre": "Hijo blanca",
   "celular": "",
   "pagado": true,
+  "medio": "transferencia",
   "fecha": 1798032332659
  },
  "54": {
@@ -370,6 +371,7 @@
   "nombre": "Hijo blanca",
   "celular": "",
   "pagado": true,
+  "medio": "transferencia",
   "fecha": 1798032324651
  },
  "64": {
