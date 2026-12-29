@@ -649,11 +649,12 @@
   "fecha": 1797821922484
  },
  "03": {
-  "celular": "",
-  "fecha": 1797790421047,
-  "nombre": "Nelson Figueredo",
   "num": "03",
-  "pagado": true
+  "nombre": "Nelson Figueredo",
+  "celular": "",
+  "pagado": true,
+  "medio": "transferencia",
+  "fecha": 1797790421047
  },
  "04": {
   "num": "04",
@@ -686,11 +687,12 @@
   "pagado": true
  },
  "08": {
-  "celular": "",
-  "fecha": 1797790421047,
-  "nombre": "Nelson Figueredo",
   "num": "08",
-  "pagado": true
+  "nombre": "Nelson Figueredo",
+  "celular": "",
+  "pagado": true,
+  "medio": "transferencia",
+  "fecha": 1797790421047
  },
  "09": {
   "celular": "",
