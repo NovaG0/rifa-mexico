@@ -270,7 +270,7 @@
   "fecha": 1797790421047,
   "nombre": "Marcela Vecina",
   "num": "51",
-  "pagado": false
+  "pagado": true
  },
  "52": {
   "num": "52",
@@ -557,7 +557,7 @@
   "fecha": 1797790421047,
   "nombre": "Marcela Vecina",
   "num": "92",
-  "pagado": false
+  "pagado": true
  },
  "93": {
   "num": "93",
