@@ -332,11 +332,12 @@
   "fecha": 1797790421047
  },
  "59": {
-  "celular": "",
-  "fecha": 1797790421047,
-  "nombre": "Profe Cata",
   "num": "59",
-  "pagado": true
+  "nombre": "Profe Cata",
+  "celular": "",
+  "pagado": true,
+  "medio": "transferencia",
+  "fecha": 1797790421047
  },
  "60": {
   "celular": "",
@@ -614,11 +615,12 @@
   "fecha": 1797811350024
  },
  "98": {
-  "celular": "",
-  "fecha": 1797790421047,
-  "nombre": "Profe Cata",
   "num": "98",
-  "pagado": true
+  "nombre": "Profe Cata",
+  "celular": "",
+  "pagado": true,
+  "medio": "transferencia",
+  "fecha": 1797790421047
  },
  "99": {
   "celular": "",
