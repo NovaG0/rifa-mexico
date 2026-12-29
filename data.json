@@ -82,11 +82,12 @@
   "fecha": 1797790421047
  },
  "21": {
-  "celular": "",
-  "fecha": 1797790421047,
-  "nombre": "Francy",
   "num": "21",
-  "pagado": true
+  "nombre": "Francy",
+  "celular": "",
+  "pagado": true,
+  "medio": "transferencia",
+  "fecha": 1797790421047
  },
  "22": {
   "celular": "",
@@ -694,11 +695,12 @@
   "fecha": 1797790421047
  },
  "07": {
-  "celular": "",
-  "fecha": 1797790421047,
-  "nombre": "Francy",
   "num": "07",
-  "pagado": true
+  "nombre": "Francy",
+  "celular": "",
+  "pagado": true,
+  "medio": "transferencia",
+  "fecha": 1797790421047
  },
  "08": {
   "num": "08",
