@@ -81,7 +81,7 @@
   "fecha": 1797790421047,
   "nombre": "Francy",
   "num": "21",
-  "pagado": false
+  "pagado": true
  },
  "22": {
   "celular": "",
@@ -662,7 +662,7 @@
   "fecha": 1797790421047,
   "nombre": "Francy",
   "num": "07",
-  "pagado": false
+  "pagado": true
  },
  "08": {
   "celular": "",
