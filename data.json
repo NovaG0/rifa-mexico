@@ -475,7 +475,8 @@
   "fecha": 1797790421047,
   "nombre": "Papá Santiago",
   "num": "74",
-  "pagado": false
+  "pagado": true,
+  "medio": "transferencia"
  },
  "75": {
   "num": "75",
@@ -551,7 +552,8 @@
   "fecha": 1797790421047,
   "nombre": "Papá Santiago",
   "num": "84",
-  "pagado": false
+  "pagado": true,
+  "medio": "transferencia"
  },
  "85": {
   "celular": "",
