@@ -227,6 +227,7 @@
   "nombre": "Cris Jose",
   "celular": "",
   "pagado": true,
+  "medio": "efectivo",
   "fecha": 1798033343206
  },
  "42": {
@@ -318,6 +319,7 @@
   "nombre": "Cris Jose",
   "celular": "",
   "pagado": true,
+  "medio": "efectivo",
   "fecha": 1798033343206
  },
  "56": {
