@@ -137,7 +137,7 @@
   "fecha": 1797790421047,
   "nombre": "Elizabeth UIS Sahir",
   "num": "29",
-  "pagado": false
+  "pagado": true
  },
  "30": {
   "celular": "",
@@ -417,7 +417,7 @@
   "fecha": 1797790421047,
   "nombre": "Elizabeth UIS Sahir",
   "num": "72",
-  "pagado": false
+  "pagado": true
  },
  "73": {
   "celular": "",
