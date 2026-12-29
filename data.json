@@ -126,11 +126,12 @@
   "pagado": false
  },
  "28": {
-  "celular": "",
-  "fecha": 1797790421047,
-  "nombre": "Yuli Tienda",
   "num": "28",
-  "pagado": true
+  "nombre": "Yuli Tienda",
+  "celular": "",
+  "pagado": true,
+  "medio": "efectivo",
+  "fecha": 1797790421047
  },
  "29": {
   "celular": "",
@@ -399,11 +400,12 @@
   "fecha": 1797821966727
  },
  "70": {
-  "celular": "",
-  "fecha": 1797790421047,
-  "nombre": "Yuli Tienda",
   "num": "70",
-  "pagado": true
+  "nombre": "Yuli Tienda",
+  "celular": "",
+  "pagado": true,
+  "medio": "efectivo",
+  "fecha": 1797790421047
  },
  "71": {
   "celular": "",
