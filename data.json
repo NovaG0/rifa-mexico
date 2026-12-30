@@ -561,8 +561,8 @@
   "num": "81",
   "nombre": "Lina yeya",
   "celular": "",
-  "pagado": false,
-  "medio": "",
+  "pagado": true,
+  "medio": "transferencia",
   "fecha": 1797821908708
  },
  "82": {
@@ -625,8 +625,8 @@
   "num": "89",
   "nombre": "Lina yeya",
   "celular": "",
-  "pagado": false,
-  "medio": "",
+  "pagado": true,
+  "medio": "transferencia",
   "fecha": 1797821897273
  },
  "90": {
