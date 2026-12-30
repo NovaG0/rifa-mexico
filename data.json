@@ -392,7 +392,8 @@
   "fecha": 1797790421047,
   "nombre": "Gonzalo",
   "num": "60",
-  "pagado": false
+  "pagado": true,
+  "medio": "transferencia"
  },
  "61": {
   "num": "61",
@@ -719,7 +720,8 @@
   "fecha": 1797790421047,
   "nombre": "Gonzalo",
   "num": "01",
-  "pagado": false
+  "pagado": true,
+  "medio": "transferencia"
  },
  "02": {
   "num": "02",
