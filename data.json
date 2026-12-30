@@ -12,7 +12,8 @@
   "fecha": 1797790421047,
   "nombre": "Chechin Deya",
   "num": "11",
-  "pagado": false
+  "pagado": true,
+  "medio": "transferencia"
  },
  "12": {
   "num": "12",
@@ -163,7 +164,8 @@
   "fecha": 1797790421047,
   "nombre": "Chechin Deya",
   "num": "30",
-  "pagado": false
+  "pagado": true,
+  "medio": "transferencia"
  },
  "31": {
   "num": "31",
