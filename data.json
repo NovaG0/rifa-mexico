@@ -217,8 +217,9 @@
   "num": "37",
   "nombre": "Alirio",
   "celular": "",
-  "pagado": false,
-  "fecha": 1798468835554
+  "pagado": true,
+  "fecha": 1798468835554,
+  "medio": "efectivo"
  },
  "38": {
   "num": "38",
@@ -328,8 +329,9 @@
   "num": "52",
   "nombre": "Alirio",
   "celular": "",
-  "pagado": false,
-  "fecha": 1798468835555
+  "pagado": true,
+  "fecha": 1798468835555,
+  "medio": "efectivo"
  },
  "53": {
   "num": "53",
