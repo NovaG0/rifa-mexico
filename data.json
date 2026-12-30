@@ -113,8 +113,9 @@
   "num": "24",
   "nombre": "Carito yeya",
   "celular": "",
-  "pagado": false,
-  "fecha": 1797821937308
+  "pagado": true,
+  "fecha": 1797821937308,
+  "medio": "transferencia"
  },
  "25": {
   "num": "25",
@@ -719,8 +720,9 @@
   "num": "02",
   "nombre": "Carito yeya",
   "celular": "",
-  "pagado": false,
-  "fecha": 1797821922484
+  "pagado": true,
+  "fecha": 1797821922484,
+  "medio": "transferencia"
  },
  "03": {
   "num": "03",
