@@ -365,7 +365,8 @@
   "fecha": 1797790421047,
   "nombre": "Santiago amix José",
   "num": "57",
-  "pagado": false
+  "pagado": true,
+  "medio": "efectivo"
  },
  "58": {
   "num": "58",
@@ -475,7 +476,8 @@
   "fecha": 1797790421047,
   "nombre": "Santiago amix José",
   "num": "71",
-  "pagado": false
+  "pagado": true,
+  "medio": "efectivo"
  },
  "72": {
   "num": "72",
