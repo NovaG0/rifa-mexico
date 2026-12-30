@@ -1,10 +1,11 @@
 {
  "10": {
-  "celular": "",
-  "fecha": 1797790421047,
-  "nombre": "Deya gemelos",
   "num": "10",
-  "pagado": false
+  "nombre": "Claudia gemelos",
+  "celular": "",
+  "pagado": false,
+  "medio": "",
+  "fecha": 1797790421047
  },
  "11": {
   "celular": "",
@@ -513,11 +514,12 @@
   "fecha": 1797790421047
  },
  "76": {
-  "celular": "",
-  "fecha": 1797790421047,
-  "nombre": "Deya gemelos",
   "num": "76",
-  "pagado": false
+  "nombre": "Claudia gemelos",
+  "celular": "",
+  "pagado": false,
+  "medio": "",
+  "fecha": 1797790421047
  },
  "77": {
   "num": "77",
