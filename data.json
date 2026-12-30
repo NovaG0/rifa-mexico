@@ -3,8 +3,8 @@
   "num": "10",
   "nombre": "Claudia gemelos",
   "celular": "",
-  "pagado": false,
-  "medio": "",
+  "pagado": true,
+  "medio": "transferencia",
   "fecha": 1797790421047
  },
  "11": {
@@ -519,8 +519,8 @@
   "num": "76",
   "nombre": "Claudia gemelos",
   "celular": "",
-  "pagado": false,
-  "medio": "",
+  "pagado": true,
+  "medio": "transferencia",
   "fecha": 1797790421047
  },
  "77": {
