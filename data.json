@@ -247,6 +247,14 @@
   "medio": "efectivo",
   "fecha": 1798033343206
  },
+ "41": {
+  "num": "41",
+  "nombre": "Marcela Vecina",
+  "celular": "",
+  "pagado": true,
+  "medio": "efectivo",
+  "fecha": 1798603391317
+ },
  "42": {
   "num": "42",
   "nombre": "Pocho Callejón",
